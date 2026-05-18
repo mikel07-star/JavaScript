@@ -1,0 +1,98 @@
+ /* console.log("Hello World");
+ console.log(typeof "Dave");
+ console.log(typeof 42);
+ console.log(typeof true); */
+
+// Strings
+/* const myVariable = "Mathematics"; */
+
+/* // String Methods
+console.log(myVariable.slice(5,2)); */
+
+/* // String Methods
+console.log(myVariable.toLowerCase()); */
+
+/* // String Methods
+console.log(myVariable.toUpperCase()); */
+
+/*  // String Methods
+ console.log(myVariable.includes("div")); */
+
+ /* // String Methods
+ console.log(myVariable.split("")); */
+
+ /* // String Methods
+ console.log("Joe,John,Dave".split(",")); */
+
+ /* // String Methods
+ console.log("Every good boy does fine".split(" ")); */
+
+
+
+ // Numbers
+
+ // An integer is a whole number
+/*  const myNumber = 42; */
+
+/*  // A numbder with a decimal point is a float which
+ references the "floating point" */
+/*  const myFloat = 42.0;
+
+const myString ="42.123abc" */
+/* const myString ="42" */
+
+/*  console.log(myFloat); */
+/*  console.log(myNumber === myFloat); */
+/*  console.log(myNumber === myString); */
+/*  console.log(myString + 3); */
+ /* console.log(Number(myString) === myNumber); */
+ /* console.log(Number(undefined)) */
+
+ //The Number.parseFloat() method parses an argument and
+// returns a floating point number. If a number cannot be
+// parsed from the argument, it returns NaN.
+
+//The toFixed() method formats a number according to how
+// many decimal points you provide as the parameter.
+
+/* console.log(Number.parseFloat(myString)) */
+/* console.log(Number.parseFloat(myString).toFixed(2)); */
+/* console.log(Number.parseInt(myString).toFixed(2)); */
+/*  console.log(typeof Number.parseFloat(myString));  */
+  /* console.log(Number.parseFloat(4.2327abc).toFixed(2)
+toString()); */
+
+
+//NaN is an acronym for Not a Number
+
+//The Number.isNaN() method determines whether the passed
+//value is NaN AND its type is Number.
+/* Number.isNaN() */
+
+//The global isNaN() function determines whether a value is NaN or not.
+
+/* console.log(Number.isNaN("Dave")) */
+
+
+
+
+
+
+// Math Method and Properties
+/*console.log(Math.PI); 
+console.log(Math.trunc(Math.PI));
+console.log(Math.round(3.5));
+console.log(Math.floor(Math.PI)); */
+
+/* console.log(Math.pow(2, 4)); */
+/* console.log(Math.min(2, 9.2,9)); */
+
+//  From 1 to 10
+console.log(Math.floor(Math.random() * 10) + 1);
+console.log(Math.floor(Math.random() * 10) + 1);
+console.log(Math.floor(Math.random() * 10) + 1);
+console.log(Math.floor(Math.random() * 10) + 1);
+console.log(Math.floor(Math.random() * 10) + 1);
+console.log(Math.floor(Math.random() * 10) + 1);
+
+
